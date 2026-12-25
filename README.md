@@ -32,21 +32,21 @@ The objective is to help business leaders decide whether late-night operations s
 ## Project Structure
 
 ```text
-ZIPPTO_NIGHT/
+Zippto_Night_Owl/
 │
 ├── data/
 │   ├── cost_rider_by_hour.csv
 │   ├── cost_sheet.json
 │   ├── customers.csv
 │   ├── experiment_assignment.csv
+│   ├── orders.csv
 │   ├── orders_classified.csv
 │   ├── orders_cleaned_intermediate.csv
 │   ├── orders_final_cleaned.csv
 │   ├── orders_since_launch.csv
-│   ├── orders.csv
 │   ├── q2_city_net_gmv.csv
 │   ├── q6_city_contribution_margin.csv
-│   ├── q6_night_day_contribution.csv
+│   ├── q6_night_day_contribution_margin.csv
 │   ├── q8_night_customer_counts.csv
 │   ├── q9_refund_rate.csv
 │   ├── q12_experiment_summary.csv
@@ -72,8 +72,9 @@ ZIPPTO_NIGHT/
 ├── q7_to_q11.py
 ├── q12_experiment_analysis.py
 ├── q12_final_validation.py
-├── README.md
-└── zippto_dataset.zip
+├── requirements.txt
+├── .gitignore
+└── README.md
 ```
 
 ## Key Findings
@@ -112,7 +113,7 @@ Night deliveries had a higher on-time delivery rate.
 
 Under the supplied cost assumptions, night operations generated a negative contribution margin.
 
-**Note:** Contribution margin in this analysis is calculated using the supplied revenue and cost components. It does not represent the company's complete operating profit.
+**Note:** Contribution margin is calculated using the supplied revenue and cost components. It does not represent the company's complete operating profit.
 
 ### 5. Free-Delivery Experiment
 
@@ -151,12 +152,16 @@ The project includes an interactive Streamlit dashboard with:
 - Statistical test results
 - Weekly novelty trend
 
+### Live Dashboard
+
+[Open Zippto Night Owl Analytics Dashboard](https://zippto-night-owl-undrd9cuf4yatx4pgfkupr.streamlit.app/)
+
 ## How to Run the Project
 
 ### Step 1: Install dependencies
 
 ```bash
-python -m pip install pandas numpy matplotlib seaborn scipy streamlit plotly
+python -m pip install -r requirements.txt
 ```
 
 ### Step 2: Run the Streamlit dashboard
@@ -183,4 +188,6 @@ A targeted, city-specific optimization strategy is recommended instead of a univ
 
 **Project:** Zippto Night Owl  
 **Focus:** Data Analytics | Business Analysis | Experiment Analysis  
-**Dashboard:** Built using Streamlit and Plotly
+**Dashboard:** Streamlit and Plotly
+
+**GitHub Repository:** [Zippto Night Owl](https://github.com/ChindanaRajeswari/Zippto-Night-Owl)
