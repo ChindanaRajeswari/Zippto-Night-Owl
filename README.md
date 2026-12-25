@@ -190,4 +190,36 @@ A targeted, city-specific optimization strategy is recommended instead of a univ
 **Focus:** Data Analytics | Business Analysis | Experiment Analysis  
 **Dashboard:** Streamlit and Plotly
 
+
+## SQL Analysis
+
+SQL analysis was performed using SQLite to answer key business questions.
+
+The SQL queries cover:
+- Total delivered orders
+- Day vs night order comparison
+- City-wise order performance
+- Average Order Value (AOV)
+- Hourly order trends
+- Refunds and cancellations
+- Average delivery time
+- Promotion-wise performance
+- City-wise Gross Merchandise Value (GMV)
+
+### How to Run SQL Analysis
+
+1. Install the required Python libraries:
+
+   pip install pandas
+
+2. Create the SQLite database:
+
+   python load_data_to_sqlite.py
+
+3. Execute the SQL analysis:
+
+   python run_sql_analysis.py
+
+The SQL queries are available in sql_analysis.sql.
+
 **GitHub Repository:** [Zippto Night Owl](https://github.com/ChindanaRajeswari/Zippto-Night-Owl)
