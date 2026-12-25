@@ -5,3 +5,4 @@ venv/
 .env
 .DS_Store
 zippto_dataset.zip
+zippto_night_owl.db
